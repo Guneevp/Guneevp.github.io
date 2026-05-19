@@ -1,1 +1,1 @@
-# Guneevp.github.io
+For Lab 6 of CSC108
